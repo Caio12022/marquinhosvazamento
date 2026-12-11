@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marquinhos Caça Vazamento · Itanhaém e Litoral</title>
-<meta name="description" content="Caça vazamento em casa, piscina, comércio e condomínio. Detecção eletrônica sem quebra-quebra, conserto na hora e relatório para a Sabesp. Limpeza de caixa d'água. De Pedro de Toledo a São Vicente, desde 2008.">
+<title>Marquinhos Caça Vazamento e Desentupidora · Itanhaém e Litoral</title>
+<meta name="description" content="Caça vazamento em casa, piscina, comércio e condomínio. Detecção eletrônica sem quebra-quebra, conserto na hora e relatório para a Sabesp. Desentupidora e limpeza de caixa d'água. De Pedro de Toledo a São Vicente, desde 2008.">
 <meta property="og:title" content="Marquinhos Caça Vazamento">
 <meta property="og:description" content="Acha o vazamento sem quebrar a casa toda. Nota 4,8 no Google. Atende todos os dias, das 7h30 às 19h.">
 <meta property="og:image" content="img/piscina-mergulho.jpg">
@@ -149,6 +149,16 @@ h2{font-size:clamp(32px,5vw,46px);font-weight:800;color:var(--azul);margin-botto
 .dica{background:#fff;border-radius:16px;padding:16px 18px;margin-bottom:24px;border:1.5px solid var(--linha);font-size:15px}
 .dica b{color:var(--azul)}
 @media(max-width:900px){.lim-foto{order:-1}.lim-foto .flutua2{left:8px}}
+/* desentupimento */
+.desentupe{background:#fff}
+.desentupe .lista li{color:var(--texto)}.desentupe .lista svg{color:var(--vermelho)}
+.des-grade{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.des-item{background:var(--agua-clara);border-radius:18px;padding:22px 18px;text-align:center}
+.des-item i{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:var(--azul);color:#fff}
+.des-item svg{width:26px;height:26px}
+.des-item b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--azul)}
+.des-item small{color:var(--suave);font-size:13px}
+@media(max-width:900px){.des-grade{order:-1}}
 
 /* como funciona */
 .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;counter-reset:p}
@@ -292,6 +302,7 @@ footer{background:var(--azul);color:#cfe3ee;padding:56px 0 28px;font-size:15px}
     </a>
     <nav class="menu">
       <a href="#servicos">Serviços</a>
+      <a href="#desentupimento">Desentupidora</a>
       <a href="#piscina">Piscina</a>
       <a href="#limpeza">Caixa d'água</a>
       <a href="#como">Como funciona</a>
@@ -341,7 +352,7 @@ footer{background:var(--azul);color:#cfe3ee;padding:56px 0 28px;font-size:15px}
     <a href="#limpeza"><i><svg><use href="#i-caixa"/></svg></i>Limpeza de caixa d'água</a>
     <a href="#s-principal"><i><svg><use href="#i-cano"/></svg></i>Ramal principal</a>
     <a href="#s-irrigacao"><i><svg><use href="#i-planta"/></svg></i>Irrigação</a>
-    <a href="#s-desentupidora"><i><svg><use href="#i-ralo"/></svg></i>Desentupidora</a>
+    <a href="#desentupimento"><i><svg><use href="#i-ralo"/></svg></i>Desentupidora</a>
   </div>
 </div>
 
@@ -401,7 +412,31 @@ footer{background:var(--azul);color:#cfe3ee;padding:56px 0 28px;font-size:15px}
       <article class="serv aparece" id="s-caixa"><div class="ic"><svg><use href="#i-caixa"/></svg></div><h3>Caixa d'água</h3><p>Limpeza e higienização da caixa, e conserto de vazamento na boia, registro, ladrão e encanamento.</p><a class="pede" href="#limpeza">Ver a limpeza →</a></article>
       <article class="serv aparece" id="s-principal"><div class="ic"><svg><use href="#i-cano"/></svg></div><h3>Ramal principal</h3><p>O cano que vem do relógio até a casa. É onde mais acontece vazamento escondido e conta alta.</p><a class="pede js-zap" href="#" data-msg="Olá, Marquinhos! Vi seu site e acho que o vazamento é no cano principal, depois do relógio.">Pedir orçamento →</a></article>
       <article class="serv aparece" id="s-irrigacao"><div class="ic"><svg><use href="#i-planta"/></svg></div><h3>Irrigação</h3><p>Vazamento em sistemas de irrigação de jardins e gramados, sem precisar cavar tudo.</p><a class="pede js-zap" href="#" data-msg="Olá, Marquinhos! Vi seu site e preciso achar um vazamento na irrigação.">Pedir orçamento →</a></article>
-      <article class="serv aparece" id="s-desentupidora"><div class="ic"><svg><use href="#i-ralo"/></svg></div><h3>Desentupidora</h3><p>Pia, ralo, vaso, caixa de gordura e esgoto. Desentupimento no Litoral Sul.</p><a class="pede js-zap" href="#" data-msg="Olá, Marquinhos! Vi seu site e preciso de desentupimento.">Pedir orçamento →</a></article>
+      <article class="serv aparece" id="s-desentupidora"><div class="ic"><svg><use href="#i-ralo"/></svg></div><h3>Desentupidora</h3><p>Pia, ralo, vaso, caixa de gordura e esgoto. Desentupimento no Litoral Sul.</p><a class="pede" href="#desentupimento">Ver o desentupimento →</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="desentupe" id="desentupimento">
+  <div class="caixa pis-grade">
+    <div class="aparece">
+      <span class="tag">Desentupidora</span>
+      <h2>Entupiu? A gente desentope</h2>
+      <p class="sub">Pia, vaso, ralo, caixa de gordura e esgoto. Atendemos casa, comércio e condomínio em Peruíbe, Itanhaém, Mongaguá e Praia Grande.</p>
+      <ul class="lista">
+        <li><svg><use href="#i-ok"/></svg>Desentupimento de pia, vaso sanitário, ralo e tanque</li>
+        <li><svg><use href="#i-ok"/></svg>Rede de esgoto e caixa de inspeção</li>
+        <li><svg><use href="#i-ok"/></svg>Limpeza de caixa de gordura</li>
+        <li><svg><use href="#i-ok"/></svg>Trabalho limpo, sem quebrar à toa</li>
+      </ul>
+      <div class="dica"><b>Todos os dias, das 7h30 às 19h.</b> Chame no WhatsApp, conte o que entupiu e a gente já passa o orçamento.</div>
+      <a class="btn btn-zap js-zap" href="#" data-msg="Olá, Marquinhos! Vi seu site e preciso de desentupimento."><svg><use href="#i-zap"/></svg>Preciso desentupir</a>
+    </div>
+    <div class="des-grade aparece">
+      <div class="des-item"><i><svg><use href="#i-ralo"/></svg></i><b>Pia e ralo</b><small>cozinha, banheiro, área</small></div>
+      <div class="des-item"><i><svg><use href="#i-casa"/></svg></i><b>Vaso sanitário</b><small>sem sujeira na casa</small></div>
+      <div class="des-item"><i><svg><use href="#i-cano"/></svg></i><b>Esgoto</b><small>rede e caixa de inspeção</small></div>
+      <div class="des-item"><i><svg><use href="#i-limpo"/></svg></i><b>Caixa de gordura</b><small>limpeza completa</small></div>
     </div>
   </div>
 </section>
