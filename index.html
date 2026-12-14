@@ -663,6 +663,7 @@ footer{background:var(--azul);color:#cfe3ee;padding:56px 0 28px;font-size:15px}
     if (onde) m += "\n*Onde:* " + onde;
     if (sinais.length) m += "\n*O que está acontecendo:* " + sinais.join(", ");
     m += "\n*Quando:* " + qdo;
+    if (window.cdConta) cdConta("zap");
     window.open(link(m), "_blank", "noopener");
   });
 
@@ -686,6 +687,18 @@ footer{background:var(--azul);color:#cfe3ee;padding:56px 0 28px;font-size:15px}
   } else document.querySelectorAll(".aparece").forEach(function(el){ el.classList.add("ok"); });
 
   document.getElementById("ano").textContent = new Date().getFullYear();
+})();
+</script>
+<script>
+/* 14/12 contador Sites CD: visita, WhatsApp, ligação e rota (só soma por mês; não guarda nada da pessoa) */
+(function(){
+  var B="https://area.sitescd.com.br/c/marquinhos-vazamento/";
+  window.cdConta=function(t){ try{ if(navigator.sendBeacon) navigator.sendBeacon(B+t); else fetch(B+t,{mode:"no-cors",keepalive:true}); }catch(e){} };
+  cdConta("visita");
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a"); if(!a) return; var h=a.getAttribute("href")||"";
+    if(/wa\.me|whatsapp\.com/.test(h)) cdConta("zap"); else if(/^tel:/.test(h)) cdConta("tel"); else if(/google\.[^/]+\/maps|maps\.google|maps\.app/.test(h)) cdConta("rota");
+  },true);
 })();
 </script>
 </body>
